@@ -2,7 +2,7 @@
 
 //update a book
 //Method: Post
-//Params: id, title, author, price
+//Params: id, title, author, year
 //Returns: success status 
 
 header("Content-Type: application/json");
